@@ -1,0 +1,13 @@
+Uuid: ecc8609971b34364a16e8804e9e276be
+ExtensionType: 1
+Name: Logic Mapper
+RepoName: logic-mapper
+ScreenVersion: 1.0.0
+SerialVersion: 1
+MinPlatformVersion: 29
+ProOnly: True
+Author: Joel Indra
+ShortDescription: Visualizes HTTP request flows as interactive diagrams within Burp Suite.
+EntryPoint: Logic-Mapper-1.0.0.jar
+BuildCommand: mvn clean package
+SupportedProducts: Pro

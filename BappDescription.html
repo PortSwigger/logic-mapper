@@ -1,0 +1,24 @@
+<p>Logic Mapper is a Burp Suite extension that helps security testers visualize and document complex business logic flows during penetration testing. HTTP requests are represented as nodes on an interactive canvas, allowing testers to map request sequences, annotate steps, and trace multi-stage workflows through a graphical interface.</p>
+
+<h2>Features</h2>
+<ul>
+  <li>Node-based canvas where each HTTP request is displayed with its method and path, arranged on a grid background for alignment.</li>
+  <li>Automatic connections link new request nodes to the previous one in sequence; manual connections between any two nodes can be created using <code class=InlineCode>Ctrl+Click</code> (or <code class=InlineCode>Cmd+Click</code>).</li>
+  <li>Split-screen sidebar displays native syntax-highlighted request and response editor tabs alongside live-synced notes for each selected node, indicated by a yellow <code class=InlineCode>!</code> marker.</li>
+  <li>Custom note nodes can be added to the canvas by right-clicking empty space and selecting Add Custom Note Node, supporting manual documentation of workflow steps with mock request/response payloads.</li>
+  <li>Right-clicking any node allows requests to be sent back to Repeater or Intruder, and requests can be sent to the mapper from Proxy history, Repeater, or Intercept contexts.</li>
+  <li>Maps can be exported to JSON and re-imported later, reconstructing the full diagram from cached response data without replaying network requests.</li>
+  <li>Connections can be removed by <code class=InlineCode>Shift+Click</code> on a connection line or via right-click menu; nodes can be deleted using <code class=InlineCode>Delete</code> or <code class=InlineCode>Backspace</code> without interfering with text input in the sidebar.</li>
+</ul>
+
+<h2>Usage</h2>
+<ol>
+  <li>Right-click any request in Proxy history, Repeater, or Intercept and select Send to Logic Mapper to add it as a node on the canvas.</li>
+  <li>Click any node on the canvas to view its request and response details in the sidebar panel on the right.</li>
+  <li>Type directly into the notes area in the sidebar to attach annotations to the selected node; the node will display a yellow <code class=InlineCode>!</code> indicator when notes are present.</li>
+  <li>To manually connect two nodes, <code class=InlineCode>Ctrl+Click</code> the source node, then click the target node to draw a connection line.</li>
+  <li>To remove a connection, <code class=InlineCode>Shift+Click</code> the connection line, or right-click it and select Remove Connection.</li>
+  <li>Right-click empty canvas space and select Add Custom Note Node to insert a teal-colored annotation node for documenting manual workflow steps.</li>
+  <li>Right-click any node and select Send to Repeater or Send to Intruder to route the request back for further testing.</li>
+  <li>To save the current map, use the export option to write the diagram to a JSON file; use the import option to reload a previously saved map from that file.</li>
+</ol>
